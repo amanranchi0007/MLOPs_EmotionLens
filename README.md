@@ -1,5 +1,5 @@
 # EmotionLens
-## AI-Based Emotion Detection System(EmotionLens) ∥ DA5402: Machine Learning Operations Lab 
+## AI-Based Emotion Detection System(EmotionLens) ∥ MLOps 
 
 
 ## Features
